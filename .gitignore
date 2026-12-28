@@ -1,0 +1,20 @@
+/target
+
+# secrets
+.env
+*.key
+*.pem
+
+# working files of a local installation
+/settings.toml
+/prompts/
+/logs/
+/backup-*/
+*.jsonl
+*.log
+
+# local development records and snapshots
+/.superpowers/
+/backup-*/
+
+__pycache__/

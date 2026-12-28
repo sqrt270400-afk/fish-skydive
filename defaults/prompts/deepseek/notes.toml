@@ -1,0 +1,10 @@
+# Conditional one-line reminders. Empty values would add nothing.
+think = "先规划，批量做确定步骤，后续用 take_note 简记。"
+long = "从用户上次对你说话到现在，你已经动手 {answers} 次，过了 {minutes} 分钟。"
+only_looking = "你最近 {answers} 次回答都没有动鼠标键盘。"
+waiting = "你已经等屏幕 {seconds} 秒了。"
+review = "你的标注画好了。仅校正标注，无误 done。"
+clicked = "用户刚才自己动了手。仅标下一步、修正或清理标注；合适则 wait for=step，完成则清理后 done。"
+lost = "画面已变，仅修正或清理失准标注；合适则 wait for=step。"
+tidy = "无新指令，仅擦已读且无用的字；全留则 wait for=user。"
+watched = "没有人说新的话。根据画面继续；仍在加载 wait for=screen，已完成 done。"
